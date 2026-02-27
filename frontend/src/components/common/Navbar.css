@@ -1,0 +1,126 @@
+.navbar {
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.dark-mode {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.navbar.light-mode {
+  background-color: #fff;
+  color: #333;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #007bff;
+  margin-right: 2rem;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar-link,
+.navbar-logout,
+.navbar-theme-btn {
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.navbar.dark-mode .navbar-link {
+  color: #fff;
+}
+
+.navbar.light-mode .navbar-link {
+  color: #333;
+}
+
+.navbar-link:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.navbar-link.admin-link {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.navbar-link.signup-link {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.navbar-link.signup-link:hover {
+  background-color: #0056b3;
+}
+
+.navbar-logout {
+  background-color: #dc3545;
+  color: #fff;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-logout:hover {
+  background-color: #c82333;
+}
+
+.navbar-theme-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar.dark-mode .navbar-theme-btn {
+  background-color: #333;
+  color: #fff;
+}
+
+.navbar.light-mode .navbar-theme-btn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.navbar-user {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navbar-menu {
+    gap: 0.5rem;
+    justify-content: center;
+  }
+
+  .navbar-logo {
+    margin-right: 0;
+  }
+}
